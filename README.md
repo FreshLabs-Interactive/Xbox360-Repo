@@ -10,9 +10,9 @@ repo tagged `xbox360-app`, with the download button pointing at that repo's late
 ## One-time setup (about 5 minutes)
 
 1. **Create the repo.** On GitHub, create a new **public** repository under `FreshLabs-Interactive` named
-   **`FreshLabs-Interactive.github.io`**. With that exact name the site lives at
-   `https://freshlabs-interactive.github.io/`. (Any other name also works; the address becomes
-   `https://freshlabs-interactive.github.io/<repo-name>/`.)
+   **`Xbox360-FreshLabs.github.io`**. With that exact name the site lives at
+   `https://xbox360-freshLabs.github.io/`. (Any other name also works; the address becomes
+   `https://xbox360-freshLabs.github.io/<repo-name>/`.)
 2. **Upload these files.** Upload everything in this folder, including the hidden `.github` folder, to the
    `main` branch. You can drag and drop on the repo's *Add file → Upload files* page. If the `.github`
    folder doesn't upload, create the file `.github/workflows/deploy.yml` by hand and paste its contents in.
