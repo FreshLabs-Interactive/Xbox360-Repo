@@ -1,0 +1,22 @@
+# Copy into an APP repo at .github/workflows/notify-store.yml
+# Tells the store site to refresh as soon as you publish a release.
+# Needs a secret STORE_DISPATCH_TOKEN (see the store README).
+name: Notify store
+
+on:
+  release:
+    types: [published, edited]
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ping the store
+        env:
+          GH_TOKEN: ${{ secrets.STORE_DISPATCH_TOKEN }}
+          # Change this if your store repo has a different name
+          STORE_REPO: FreshLabs-Interactive/FreshLabs-Interactive.github.io
+        run: |
+          gh api "repos/$STORE_REPO/dispatches" \
+            -f event_type=app-released \
+            -f "client_payload[repo]=${{ github.repository }}"

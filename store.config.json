@@ -1,0 +1,17 @@
+{
+  "owner": "FreshLabs-Interactive",
+  "topic": "xbox360-app",
+
+  "siteTitle": "FreshLabs Interactive",
+  "siteSubtitle": "Xbox 360 Homebrew",
+  "tagline": "Free homebrew apps for your Xbox 360. Pick one, hit download, and you're set.",
+
+  "links": [
+    { "label": "GitHub", "url": "https://github.com/FreshLabs-Interactive" }
+  ],
+
+  "includeRepos": [],
+  "excludeRepos": [],
+  "showAppsWithoutReleases": true,
+  "newBadgeDays": 21
+}

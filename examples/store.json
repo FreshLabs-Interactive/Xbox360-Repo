@@ -1,0 +1,12 @@
+{
+  "name": "Fresh Launcher",
+  "tagline": "A fast, clean launcher for your homebrew apps.",
+  "description": "Fresh Launcher scans your drives and shows every homebrew app in one tidy grid.\n\n- Works from USB or the internal drive\n- Custom themes\n- Controller-friendly menus",
+  "category": "Utility",
+  "icon": "store/icon.png",
+  "banner": "store/banner.jpg",
+  "screenshots": ["store/shot1.png", "store/shot2.png"],
+  "requirements": ["RGH / JTAG or BadUpdate", "Aurora or FreeStyle Dash"],
+  "featured": false,
+  "download": ".zip"
+}
